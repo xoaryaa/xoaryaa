@@ -12,7 +12,7 @@
 </h1>
 <h1 align="center">
   hi
-  <img src="https://assets.streamlinehq.com/image/private/w_34,h_34,ar_1/f_auto/v1/icons/5/pink-heart-apjb7oxajd602t5kwwp9yg5.png/pink-heart-8k0ab869jd2i22j68m8yj.png?_a=DATAg1XyZAA0" alt="heart" height="28" />
+  <!-- <img src="https://assets.streamlinehq.com/image/private/w_34,h_34,ar_1/f_auto/v1/icons/5/pink-heart-apjb7oxajd602t5kwwp9yg5.png/pink-heart-8k0ab869jd2i22j68m8yj.png?_a=DATAg1XyZAA0" alt="heart" height="28" /> -->
   i'm
   <img src="arya-pixel.svg" alt="ARYA" height="32" />
 </h1>
